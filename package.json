@@ -1,0 +1,70 @@
+{
+  "name": "kalite-teskilati",
+  "productName": "Kalite Teşkilatı",
+  "version": "1.0.0",
+  "description": "Kalite Teşkilatı — kalite kontrol hiyerarşisi: makamlar, görevler, yetkiler ve ilişkiler (TR/EN/AR). Windows masaüstü (kurulumlu).",
+  "main": "main.js",
+  "author": "departures-mil",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "surum": "node tools/surum.js",
+    "test": "node --test test/app.test.js test/electron-smoke.test.js",
+    "test:electron": "node --test test/electron-smoke.test.js",
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "build": {
+    "appId": "com.departuresmil.kaliteteskilati",
+    "productName": "Kalite Teşkilatı",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "lan.js",
+      "package.json",
+      "cekirdek/**/*",
+      "www/**/*"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "KaliteTeskilati",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowElevation": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Kalite Teşkilatı",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "multiLanguageInstaller": true,
+      "installerLanguages": [
+        "tr_TR",
+        "en_US",
+        "ar_SA"
+      ],
+      "language": "1055",
+      "artifactName": "KaliteTeskilati-Setup-${version}.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8"
+  }
+}

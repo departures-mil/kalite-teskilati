@@ -1,7 +1,7 @@
 {
   "name": "kalite-teskilati",
   "productName": "Kalite Teşkilatı",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Kalite Teşkilatı — kalite kontrol hiyerarşisi: makamlar, görevler, yetkiler ve ilişkiler (TR/EN/AR). Windows masaüstü (kurulumlu).",
   "main": "main.js",
   "author": "departures-mil",

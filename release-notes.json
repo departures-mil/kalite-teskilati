@@ -1,4 +1,9 @@
 {
+  "1.0.4": {
+    "tr": "Yeni sürüm bulunduğunda açılışta güncelleme veya erteleme seçeneği gösterilir.",
+    "en": "Choose to install or defer a new update at startup.",
+    "ar": "اختر تثبيت التحديث الجديد أو تأجيله عند بدء التشغيل."
+  },
   "1.0.3": {
     "tr": "Windows uygulamasında Ctrl+F ile ekrandaki kelimeleri arayabilirsiniz.",
     "en": "Use Ctrl+F to find words on the current screen in the Windows app.",
@@ -19,7 +24,7 @@
     "en": "First release. A clickable hierarchy chart of the quality organisation: 16 positions and 1 board. Clicking a box opens its duties, authority, limits of authority and relations with other positions; each box takes the names of the holder and the deputy. Release-for-delivery flow (two-key rule), list of positions and printing. Advisor: online with your own AI key, offline with the built-in advisor when there is no key or no internet. Translation of notes into three languages (online, otherwise with the offline AI package). Sync: your own private GitHub repository and, without internet, Wi-Fi between computers on the same network; no record is deleted or overwritten. Turkish, English, Arabic; colour schemes; one-click updates (changed parts only).",
     "ar": "الإصدار الأول. مخطط هرمي تفاعلي لتنظيم الجودة: 16 منصبًا ولجنة واحدة. بالنقر على أي مربع تظهر المهام والصلاحيات وحدود الصلاحية والعلاقات مع المناصب الأخرى؛ ويُكتب في كل مربع اسم شاغل المنصب ونائبه. مسار اعتماد التسليم (قاعدة المفتاحين)، وقائمة المناصب، والطباعة. المستشار: يجيب عبر الإنترنت بمفتاح الذكاء الاصطناعي الخاص بك، ودون اتصال بالمستشار المدمج عند غياب المفتاح أو الإنترنت. ترجمة الملاحظات إلى ثلاث لغات (عبر الإنترنت، وإلا فبحزمة الذكاء الاصطناعي غير المتصلة). المزامنة: مستودع GitHub الخاص بك، ودون إنترنت عبر Wi-Fi بين الحواسيب على الشبكة نفسها؛ لا يُحذف أي سجل ولا يُستبدل. التركية والإنجليزية والعربية؛ أنظمة ألوان؛ تحديث بضغطة واحدة (الأجزاء المتغيرة فقط)."
   },
-  "tr": "Windows uygulamasında Ctrl+F ile ekrandaki kelimeleri arayabilirsiniz.",
-  "en": "Use Ctrl+F to find words on the current screen in the Windows app.",
-  "ar": "يمكنك البحث عن الكلمات في الشاشة الحالية لتطبيق ويندوز باستخدام Ctrl+F."
+  "tr": "Yeni sürüm bulunduğunda açılışta güncelleme veya erteleme seçeneği gösterilir.",
+  "en": "Choose to install or defer a new update at startup.",
+  "ar": "اختر تثبيت التحديث الجديد أو تأجيله عند بدء التشغيل."
 }
